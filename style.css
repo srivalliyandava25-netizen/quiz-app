@@ -1,0 +1,87 @@
+body {
+    background:  linear-gradient(135deg, #25334d, #243b55);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 50px;
+    border-radius: 12px;
+    width: 440px;
+    box-shadow: 0 10px 25px rgba(85, 85, 85, 0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 30px;
+}
+
+#question {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+#option-container button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #f0f0f0;
+    transition: 0.3s;
+    color: black;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#option-container button:hover {
+    background: #dcdcdc;
+}
+
+.correct {
+    background-color: #4caf50 !important;
+    color: white;
+}
+
+.wrong {
+    background-color: #f44336 !important;
+    color: white;
+    font-size: 15px;
+
+}
+
+#nextBtn {
+    margin-top: 15px;
+    padding: 15px 25px;
+    background: #673ab7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: none;
+    font-size: 20px
+}
+
+#score {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+    color: white;
+}
+
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+}
